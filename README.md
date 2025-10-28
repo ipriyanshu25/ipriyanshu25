@@ -7,16 +7,15 @@
   <a href="mailto:priyanshuyad2001@gmail.com">
     <img src="https://img.shields.io/badge/Email-priyanshuyad2001%40gmail.com-informational?style=for-the-badge&logo=gmail" />
   </a>
-  <a href="https://github.com/ipriyanshu25">
+  <!-- <a href="https://github.com/ipriyanshu25">
     <img src="https://img.shields.io/github/followers/ipriyanshu25?style=for-the-badge&logo=github&label=Followers" />
-  </a>
+  </a> -->
   <a href="https://github.com/ipriyanshu25?tab=repositories">
     <img src="https://img.shields.io/badge/Projects-Explore-informational?style=for-the-badge&logo=vercel" />
   </a>
-  <!-- TODO: add your LinkedIn once ready
-  <a href="https://www.linkedin.com/in/priyanshu-yadav/">
+  <a href="https://www.linkedin.com/in/priyanshu-yadav-213b1b250/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a> -->
+  </a> 
 </p>
 
 ---
@@ -51,7 +50,7 @@ Currently pursuing **B.Tech CSE @ GLA University (Sep 2022 – Present)**, based
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="38" alt="MongoDB"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="38" alt="MySQL"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="38" alt="Firebase"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" height="38" alt="AWS"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" height="38" alt="AWS"/>
   <!-- Tools -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="38" alt="Git"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="38" alt="Linux"/>
@@ -85,7 +84,6 @@ Currently pursuing **B.Tech CSE @ GLA University (Sep 2022 – Present)**, based
 - **CollabGlam** — Campaign workflow platform (RBAC, approvals, payouts, analytics). <!-- TODO: link -->
 - **ShareMitra** — Affiliate task marketplace with wallet & automated payouts. <!-- TODO: link -->
 
-> 💡 Replace the “TODO: link” comments with your repository URLs when they’re public.
 
 ---
 
@@ -110,7 +108,7 @@ Currently pursuing **B.Tech CSE @ GLA University (Sep 2022 – Present)**, based
 ---
 
 ### 📫 Reach
-Mathura, Uttar Pradesh · India  
+Etawah, Uttar Pradesh · India  
 ✉️ **priyanshuyad2001@gmail.com**
 
 <!-- Footer wave -->
